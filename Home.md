@@ -159,7 +159,7 @@ Only the current active Grant can export.
 
 There are no current other fixes for this limitation in Lightning Salesforce.
 
-### Default metadata issues deploying to org (Scratch, Sandbox)
+## Default metadata issues deploying to org (Scratch, Sandbox)
 These issues mostly related to development & QA lifecycle when setting up new org.
 While deploy to full org current repo has these issues in metadata that needs to be removed from package
 Reports and Dashboard Folders are shared to specific user ID that only for scratch but will never exists on other target org as this examples
