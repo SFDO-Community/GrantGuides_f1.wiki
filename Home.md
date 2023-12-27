@@ -144,9 +144,9 @@ The Grant Content Kit leverages Salesforce Topics to allow organizations to add 
 
 To use topics, you have to [enable](https://help.salesforce.com/s/articleView?id=sf.knowledge_topics.htm&type=5) them on the Content Block object.
 
-### Known issues & Limitations
+# Known issues & Limitations
 
-#### Grant Preview (Export)
+## Grant Preview (Export)
 To pass record context and parameters from Lightning to Visual Force requires keeping a state of current Grant record.
 Lightning for security reasons (CROSS-SITE scripting attacks) do not allow any parameter passed to Visual Force because VFP is on different domain from LEX.
 
@@ -158,6 +158,29 @@ This solution leads to limit of user can export only current grant and not able 
 Only the current active Grant can export.
 
 There are no current other fixes for this limitation in Lightning Salesforce.
+
+### Default metadata issues deploying to org (Scratch, Sandbox)
+These issues mostly related to development & QA lifecycle when setting up new org.
+While deploy to full org current repo has these issues in metadata that needs to be removed from package
+Reports and Dashboard Folders are shared to specific user ID that only for scratch but will never exists on other target org as this examples
+
+Dashboard Folder
+[test-kdhrnflzy1zq@example.com](mailto:test-kdhrnflzy1zq@example.com)
+
+Manage
+[test-kdhrnflzy1zq@example.com](mailto:test-kdhrnflzy1zq@example.com)
+User
+
+Report or Folder
+
+Manage
+[test-kdhrnflzy1zq@example.com](mailto:test-kdhrnflzy1zq@example.com)
+User
+
+Home page layout has unknown item standard-Tags need to remove that
+
+App Menu - need to remove from repo it not required for any org.
+
 
 # Developer Documentation
 
